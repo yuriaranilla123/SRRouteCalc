@@ -1,5 +1,5 @@
 const FUNDING_CONFIG = {
-    month: 'November',
+    month: 'December',
     current: 0,
     goal: 1,
 };
